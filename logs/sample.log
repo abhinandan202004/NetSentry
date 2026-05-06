@@ -1,0 +1,7 @@
+2026-05-06 10:22:14 ERROR Packet loss detected on Node-12
+2026-05-06 10:22:20 WARNING CPU usage exceeded threshold
+2026-05-06 10:23:01 INFO Link restored successfully
+2026-05-06 10:24:11 CRITICAL Authentication failure detected
+2026-05-06 10:25:30 ERROR Packet loss detected on Node-12
+2026-05-06 10:26:45 WARNING Memory usage exceeded threshold
+2026-05-06 10:27:00 ERROR Service timeout occurred
